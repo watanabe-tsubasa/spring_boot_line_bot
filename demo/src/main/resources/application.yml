@@ -1,0 +1,6 @@
+line:
+  channel-access-token: ${CHANNEL_ACCESS_TOKEN}
+  channel-secret: ${CHANNEL_SECRET}
+spring:
+  config:
+    import: optional:file:.env
